@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "TechNova Solutions", "location": "Pune", "industry": "IT Services" },
+  { "id": 2, "name": "GreenLeaf Organics", "location": "Bangalore", "industry": "Agriculture" },
+  { "id": 3, "name": "Skyline Infotech", "location": "Hyderabad", "industry": "Software" },
+  { "id": 4, "name": "Urban Designs", "location": "Mumbai", "industry": "Architecture" },
+  { "id": 5, "name": "NextGen Robotics", "location": "Chennai", "industry": "Robotics" },
+  { "id": 6, "name": "FusionWare Labs", "location": "Delhi", "industry": "AI & ML" },
+  { "id": 7, "name": "BluePeak Analytics", "location": "Pune", "industry": "Data Analytics" },
+  { "id": 8, "name": "Solaris Energy Corp", "location": "Ahmedabad", "industry": "Renewable Energy" },
+  { "id": 9, "name": "Medisphere HealthTech", "location": "Hyderabad", "industry": "Healthcare" },
+  { "id": 10, "name": "AeroLink Systems", "location": "Bangalore", "industry": "Aerospace" }
+]
